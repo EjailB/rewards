@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заявка на розыгрыш | Arizona RP Casa-Grande</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0f172a;
+            background-image: 
+                radial-gradient(at 10% 10%, rgba(127, 29, 29, 0.15) 0px, transparent 50%),
+                radial-gradient(at 90% 90%, rgba(153, 27, 27, 0.15) 0px, transparent 50%);
+        }
+        
+        textarea::-webkit-scrollbar { width: 6px; }
+        textarea::-webkit-scrollbar-track { background: #1e293b; border-radius: 3px; }
+        textarea::-webkit-scrollbar-thumb { background: #7f1d1d; border-radius: 3px; }
+        textarea::-webkit-scrollbar-thumb:hover { background: #b91c1c; }
+
+        input:focus, textarea:focus {
+            box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 selection:bg-red-900/50">
+
+    <div class="w-full max-w-lg bg-slate-900/80 backdrop-blur-sm border border-slate-800 rounded-3xl shadow-[0_0_60px_-15px_rgba(239,68,68,0.2)] p-8 md:p-10 relative overflow-hidden">
+        
+        <div class="absolute inset-x-0 -top-px h-px w-1/2 mx-auto bg-gradient-to-r from-transparent via-red-500 to-transparent"></div>
+
+        <div class="text-center mb-10 relative">
+            <h2 class="text-red-500 font-bold uppercase tracking-widest text-sm mb-2">Заявка на розыгрыш</h2>
+            <div class="inline-block relative">
+                <h1 class="text-4xl font-extrabold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-red-200">
+                    ARIZONA RP
+                </h1>
+                <span class="absolute -top-1 -right-4 flex h-3 w-3">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500 shadow-lg shadow-red-500/50"></span>
+                </span>
+            </div>
+            <p class="text-base text-slate-400 mt-2 font-medium tracking-wide uppercase">Подача заявки / Casa-Grande</p>
+        </div>
+
+        <form id="applyForm" class="space-y-6">
+            
+            <div class="group">
+                <label for="nickname" class="block text-sm font-semibold text-slate-300 mb-2.5 group-focus-within:text-red-400 transition-colors">
+                    Игровой никнейм
+                </label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-600 group-focus-within:text-red-500">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                    </div>
+                    <input type="text" id="nickname" name="nickname" required
+                        class="w-full bg-slate-950 border-2 border-slate-800 rounded-2xl pl-12 pr-4 py-4 text-lg text-white placeholder-slate-600 focus:outline-none focus:border-red-800 transition-all duration-300"
+                        placeholder="Quake_Marnew">
+                </div>
+            </div>
+
+            <div class="relative bg-slate-950 border-2 border-slate-800 p-5 rounded-2xl flex items-center justify-between hover:border-red-900/50 transition-colors cursor-pointer group">
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center h-5">
+                        <input type="checkbox" id="server" name="server" required
+                            class="form-checkbox h-6 w-6 rounded-md border-slate-700 bg-slate-900 text-red-600 focus:ring-red-500 focus:ring-offset-slate-950 focus:ring-offset-2 cursor-pointer accent-red-600">
+                    </div>
+                    <label for="server" class="font-medium text-slate-200 cursor-pointer select-none text-lg">
+                        Играю на <span class="text-red-400 font-bold">Casa-Grande [18]</span>
+                    </label>
+                </div>
+                <svg class="w-6 h-6 text-red-800 opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+
+            <div class="relative bg-slate-950 border-2 border-slate-800 p-5 rounded-2xl flex items-center justify-between hover:border-red-900/50 transition-colors cursor-pointer group">
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center h-5">
+                        <input type="checkbox" id="payment" name="payment" required
+                            class="form-checkbox h-6 w-6 rounded-md border-slate-700 bg-slate-900 text-red-600 focus:ring-red-500 focus:ring-offset-slate-950 focus:ring-offset-2 cursor-pointer accent-red-600">
+                    </div>
+                    <label for="payment" class="font-medium text-slate-200 cursor-pointer select-none text-lg">
+                        Готов заплатить <span class="text-red-400 font-bold">1 млн виртов</span> за участие
+                    </label>
+                </div>
+                <svg class="w-6 h-6 text-red-800 opacity-0 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+
+            <div class="group">
+                <label for="desire" class="block text-sm font-semibold text-slate-300 mb-2.5 group-focus-within:text-red-400 transition-colors">
+                    Что хотите получить?
+                </label>
+                <input type="text" id="desire" name="desire" required
+                    class="w-full bg-slate-950 border-2 border-slate-800 rounded-2xl px-5 py-4 text-lg text-white placeholder-slate-600 focus:outline-none focus:border-red-800 transition-all duration-300"
+                    placeholder="Например: Маверик, нимб или 50кк">
+            </div>
+
+            <div class="group">
+                <label for="telegram" class="block text-sm font-semibold text-slate-300 mb-2.5 group-focus-within:text-red-400 transition-colors">
+                    Ваш Telegram
+                </label>
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-600 group-focus-within:text-red-500">
+                        <span class="font-mono text-xl">@</span>
+                    </div>
+                    <input type="text" id="telegram" name="telegram" required
+                        class="w-full bg-slate-950 border-2 border-slate-800 rounded-2xl pl-12 pr-4 py-4 text-lg text-white placeholder-slate-600 focus:outline-none focus:border-red-800 transition-all duration-300"
+                        placeholder="username">
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn"
+                class="w-full group relative bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-bold text-xl py-5 px-8 rounded-2xl transition-all duration-300 shadow-lg shadow-red-900/30 hover:shadow-red-900/50 active:scale-[0.98] focus:outline-none focus:ring-4 focus:ring-red-300/30 cursor-pointer">
+                <span class="relative z-10 flex items-center justify-center gap-2">
+                    Отправить заявку
+                    <svg class="w-6 h-6 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg>
+                </span>
+                <span class="absolute inset-0 rounded-2xl bg-red-500 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-500"></span>
+            </button>
+
+        </form>
+        
+        <div class="mt-8 text-center border-t border-slate-800 pt-6">
+            <p class="text-xs text-slate-500 font-semibold tracking-wider uppercase">Tombresyt_group</p>
+        </div>
+
+    </div>
+
+    <script>
+        const webhookUrl = "https://discord.com/api/webhooks/1530635365101342791/3-xHpttNVk5oPXBFEFcKtFJn2s9Qc7uFvZEz8Hhbb1wTrAiKRuRz9yJTZ7n-9_JkHRPB";
+
+        document.getElementById('applyForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const submitBtn = document.getElementById('submitBtn');
+            submitBtn.disabled = true;
+            submitBtn.style.opacity = '0.7';
+
+            const nickname = document.getElementById('nickname').value;
+            const server = document.getElementById('server').checked ? 'Да [18 Casa-Grande]' : 'Нет';
+            const payment = document.getElementById('payment').checked ? 'Готов (1 млн виртов)' : 'Не готов';
+            const desire = document.getElementById('desire').value;
+            const telegram = document.getElementById('telegram').value;
+
+            const embed = {
+                title: "Новая заявка на розыгрыш",
+                color: 15158332,
+                fields: [
+                    {
+                        name: "Игровой никнейм",
+                        value: "```" + nickname + "```",
+                        inline: false
+                    },
+                    {
+                        name: "Сервер",
+                        value: server,
+                        inline: true
+                    },
+                    {
+                        name: "Оплата участия",
+                        value: payment,
+                        inline: true
+                    },
+                    {
+                        name: "Желаемый приз",
+                        value: "```" + desire + "```",
+                        inline: false
+                    },
+                    {
+                        name: "Telegram",
+                        value: "@" + telegram.replace('@', ''),
+                        inline: false
+                    }
+                ],
+                footer: {
+                    text: "Tombresyt_group • Arizona RP Casa-Grande"
+                },
+                timestamp: new Date().toISOString()
+            };
+
+            try {
+                const response = await fetch(webhookUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ embeds: [embed] })
+                });
+
+                if (response.ok) {
+                    alert('Заявка успешно отправлена!');
+                    document.getElementById('applyForm').reset();
+                } else {
+                    alert('Ошибка при отправке. Попробуйте позже.');
+                }
+            } catch (error) {
+                console.error(error);
+                alert('Произошла ошибка соединения.');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.style.opacity = '1';
+            }
+        });
+    </script>
+</body>
+</html>
